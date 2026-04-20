@@ -1,0 +1,2 @@
+# verityminig
+mining company website
